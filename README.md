@@ -16,9 +16,14 @@ A small, manual QA learning exercise against the public [Sauce Labs Sample Appli
 
 - [Test cases](test-cases.md) — setup, steps, and expected results
 - [Test run](test-run.md) — observed results, test data, and limitations
+- [Finding report template](.github/ISSUE_TEMPLATE/saucedemo-finding.md) — environment, reproduction steps, expected and actual results, impact, and evidence
 
 ## Scope
 
 The run covered login validation, inventory display, price sorting, adding an item to the cart, required checkout fields, and completing a sample order. No unexpected behavior was observed in these six checks. This result applies only to the recorded run and does not establish that the application has no defects.
 
 The sample app and its public test credentials are provided by the [official Sauce Labs sample-app-web repository](https://github.com/saucelabs/sample-app-web). Use only the public demo and synthetic checkout data for this exercise.
+
+## Reporting an unexpected behavior
+
+Use the [GitHub finding template](.github/ISSUE_TEMPLATE/saucedemo-finding.md) for reproducible unexpected behavior observed against the public demo. Do not include passwords or real personal data in a report or attachment.
